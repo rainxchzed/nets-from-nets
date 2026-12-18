@@ -1,0 +1,561 @@
+model,pattern,seed,theta,labels,steps,group,weights,rel_error,val_before,val_all_theta,val_only_this,val_fix_this
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1532,1.6417,3.7361,1.6603,3.6743
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1794,1.6417,3.7361,1.6512,3.6885
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,0,attention q/k/v,245760,0.3251,1.6417,3.7361,2.0145,3.4410
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,0,attention output,82560,0.3521,1.6417,3.7361,2.0629,3.3175
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,0,LayerNorms,2816,0.0836,1.6417,3.7361,1.7713,3.5265
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,0,FFN up (net.0),330240,0.2448,1.6417,3.7361,1.8621,3.6747
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,0,FFN down (net.2),328320,0.5856,1.6417,3.7361,2.5058,3.2381
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,0,output head,64500,0.1748,1.6417,3.7361,1.6757,3.6612
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1460,1.6449,3.8984,1.6597,3.8802
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1776,1.6449,3.8984,1.6515,3.9047
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,0,attention q/k/v,245760,0.3304,1.6449,3.8984,2.0156,3.6993
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,0,attention output,82560,0.3227,1.6449,3.8984,1.9928,3.4746
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,0,LayerNorms,2816,0.0972,1.6449,3.8984,1.9127,3.5943
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,0,FFN up (net.0),330240,0.2468,1.6449,3.8984,1.8617,3.7485
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,0,FFN down (net.2),328320,0.5939,1.6449,3.8984,2.5500,3.3633
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,0,output head,64500,0.1838,1.6449,3.8984,1.6820,3.7617
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1550,1.6437,3.8751,1.6630,3.8283
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1820,1.6437,3.8751,1.6499,3.8627
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,0,attention q/k/v,245760,0.3235,1.6437,3.8751,2.1971,3.4935
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,0,attention output,82560,0.3763,1.6437,3.8751,2.0914,3.5706
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,0,LayerNorms,2816,0.0970,1.6437,3.8751,1.7828,3.6690
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,0,FFN up (net.0),330240,0.2513,1.6437,3.8751,1.8662,3.9079
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,0,FFN down (net.2),328320,0.5839,1.6437,3.8751,2.5719,3.3851
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,0,output head,64500,0.1774,1.6437,3.8751,1.6815,3.8332
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1423,1.6470,3.8450,1.6601,3.7918
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1922,1.6470,3.8450,1.6577,3.8115
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,0,attention q/k/v,245760,0.3372,1.6470,3.8450,2.0412,3.5852
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,0,attention output,82560,0.3434,1.6470,3.8450,2.0143,3.5348
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,0,LayerNorms,2816,0.1000,1.6470,3.8450,1.8524,3.5232
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,0,FFN up (net.0),330240,0.2438,1.6470,3.8450,1.8793,3.8037
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,0,FFN down (net.2),328320,0.5841,1.6470,3.8450,2.4864,3.2177
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,0,output head,64500,0.1637,1.6470,3.8450,1.6682,3.7940
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1437,1.6431,4.0270,1.6562,3.9625
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1867,1.6431,4.0270,1.6543,3.9983
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,0,attention q/k/v,245760,0.3272,1.6431,4.0270,1.9254,3.8468
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,0,attention output,82560,0.3277,1.6431,4.0270,1.8771,3.7062
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,0,LayerNorms,2816,0.0991,1.6431,4.0270,1.8877,3.5707
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,0,FFN up (net.0),330240,0.2373,1.6431,4.0270,1.8267,3.8825
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,0,FFN down (net.2),328320,0.5843,1.6431,4.0270,2.6293,3.1867
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,0,output head,64500,0.2050,1.6431,4.0270,1.6787,3.8479
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1422,1.6388,3.8020,1.6583,3.7919
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1904,1.6388,3.8020,1.6526,3.7906
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,0,attention q/k/v,245760,0.3290,1.6388,3.8020,2.0670,3.6537
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,0,attention output,82560,0.3627,1.6388,3.8020,1.9862,3.4666
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,0,LayerNorms,2816,0.0909,1.6388,3.8020,1.9120,3.4414
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,0,FFN up (net.0),330240,0.2416,1.6388,3.8020,1.8578,3.6684
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,0,FFN down (net.2),328320,0.5767,1.6388,3.8020,2.3606,3.3210
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,0,output head,64500,0.2294,1.6388,3.8020,1.6701,3.7048
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1539,1.6346,3.7444,1.6541,3.6948
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1793,1.6346,3.7444,1.6432,3.7283
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,0,attention q/k/v,245760,0.3306,1.6346,3.7444,2.1468,3.4625
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,0,attention output,82560,0.3629,1.6346,3.7444,2.0231,3.3103
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,0,LayerNorms,2816,0.0870,1.6346,3.7444,1.7996,3.5390
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,0,FFN up (net.0),330240,0.2453,1.6346,3.7444,1.8622,3.5407
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,0,FFN down (net.2),328320,0.5737,1.6346,3.7444,2.3642,3.3178
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,0,output head,64500,0.2011,1.6346,3.7444,1.6704,3.7336
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1540,1.6380,3.7048,1.6520,3.6582
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1913,1.6380,3.7048,1.6506,3.6995
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,0,attention q/k/v,245760,0.3194,1.6380,3.7048,2.2073,3.4809
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,0,attention output,82560,0.3668,1.6380,3.7048,2.0707,3.2496
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,0,LayerNorms,2816,0.0765,1.6380,3.7048,1.8106,3.5988
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,0,FFN up (net.0),330240,0.2570,1.6380,3.7048,1.8185,3.6545
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,0,FFN down (net.2),328320,0.5850,1.6380,3.7048,2.4463,3.3178
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,0,output head,64500,0.2063,1.6380,3.7048,1.6721,3.6700
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1472,1.6461,4.0910,1.6613,4.0951
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1862,1.6461,4.0910,1.6549,4.0960
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,0,attention q/k/v,245760,0.3199,1.6461,4.0910,2.0519,3.7286
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,0,attention output,82560,0.3500,1.6461,4.0910,1.9787,3.7963
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,0,LayerNorms,2816,0.1196,1.6461,4.0910,1.8704,3.7667
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,0,FFN up (net.0),330240,0.2673,1.6461,4.0910,1.8733,3.8884
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,0,FFN down (net.2),328320,0.5874,1.6461,4.0910,2.5675,3.2211
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,0,output head,64500,0.2215,1.6461,4.0910,1.6804,3.9263
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1469,1.6451,3.8345,1.6569,3.8132
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1754,1.6451,3.8345,1.6550,3.8078
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,0,attention q/k/v,245760,0.3281,1.6451,3.8345,2.2272,3.3960
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,0,attention output,82560,0.3291,1.6451,3.8345,1.9522,3.6554
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,0,LayerNorms,2816,0.0848,1.6451,3.8345,1.7660,3.5977
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,0,FFN up (net.0),330240,0.2521,1.6451,3.8345,1.8572,3.7231
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,0,FFN down (net.2),328320,0.5852,1.6451,3.8345,2.5133,3.3382
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,0,output head,64500,0.2165,1.6451,3.8345,1.6808,3.7300
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1584,1.6483,3.7751,1.6687,3.7325
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1768,1.6483,3.7751,1.6548,3.7650
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,0,attention q/k/v,344064,0.2507,1.6483,3.7751,1.8538,3.5787
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,0,attention output,115584,0.3540,1.6483,3.7751,1.9982,3.3706
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,0,LayerNorms,3072,0.1030,1.6483,3.7751,1.7738,3.3844
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,0,FFN up (net.0),264192,0.2179,1.6483,3.7751,1.8080,3.5480
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,0,FFN down (net.2),262656,0.5758,1.6483,3.7751,2.6101,3.1085
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,0,output head,64500,0.1748,1.6483,3.7751,1.7131,3.6482
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1456,1.6469,3.9182,1.6669,3.8867
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1789,1.6469,3.9182,1.6533,3.9053
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,0,attention q/k/v,344064,0.2561,1.6469,3.9182,2.0364,3.6182
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,0,attention output,115584,0.3401,1.6469,3.9182,1.9548,3.5635
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,0,LayerNorms,3072,0.0888,1.6469,3.9182,1.7814,3.6856
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,0,FFN up (net.0),264192,0.2395,1.6469,3.9182,1.8503,3.6570
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,0,FFN down (net.2),262656,0.5790,1.6469,3.9182,2.7926,3.2276
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,0,output head,64500,0.2424,1.6469,3.9182,1.6870,3.7825
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1502,1.6363,3.8246,1.6542,3.7874
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1816,1.6363,3.8246,1.6398,3.8269
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,0,attention q/k/v,344064,0.2723,1.6363,3.8246,2.0682,3.4887
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,0,attention output,115584,0.3441,1.6363,3.8246,1.9515,3.5560
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,0,LayerNorms,3072,0.1022,1.6363,3.8246,1.7350,3.4884
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,0,FFN up (net.0),264192,0.2483,1.6363,3.8246,1.8163,3.5700
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,0,FFN down (net.2),262656,0.5577,1.6363,3.8246,2.5943,3.2632
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,0,output head,64500,0.2100,1.6363,3.8246,1.6881,3.6923
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1421,1.6384,3.9078,1.6532,3.8943
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1880,1.6384,3.9078,1.6479,3.9363
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,0,attention q/k/v,344064,0.2659,1.6384,3.9078,1.9353,3.6982
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,0,attention output,115584,0.3550,1.6384,3.9078,2.0038,3.5993
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,0,LayerNorms,3072,0.1030,1.6384,3.9078,1.8380,3.4630
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,0,FFN up (net.0),264192,0.2395,1.6384,3.9078,1.8081,3.7661
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,0,FFN down (net.2),262656,0.5627,1.6384,3.9078,2.8446,3.2170
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,0,output head,64500,0.1998,1.6384,3.9078,1.6579,3.8670
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1470,1.6407,3.7918,1.6573,3.7298
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1795,1.6407,3.7918,1.6468,3.7581
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,0,attention q/k/v,344064,0.2786,1.6407,3.7918,1.8952,3.4851
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,0,attention output,115584,0.3172,1.6407,3.7918,1.8434,3.5394
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,0,LayerNorms,3072,0.0822,1.6407,3.7918,1.7533,3.5122
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,0,FFN up (net.0),264192,0.2489,1.6407,3.7918,1.7841,3.7016
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,0,FFN down (net.2),262656,0.5586,1.6407,3.7918,2.7390,2.9697
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,0,output head,64500,0.2025,1.6407,3.7918,1.6732,3.7243
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1517,1.6386,3.8277,1.6565,3.7840
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1819,1.6386,3.8277,1.6499,3.8076
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,0,attention q/k/v,344064,0.2719,1.6386,3.8277,2.1099,3.5835
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,0,attention output,115584,0.3486,1.6386,3.8277,1.9831,3.4953
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,0,LayerNorms,3072,0.1135,1.6386,3.8277,1.8453,3.4090
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,0,FFN up (net.0),264192,0.2680,1.6386,3.8277,1.8231,3.6262
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,0,FFN down (net.2),262656,0.5564,1.6386,3.8277,2.4210,3.4226
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,0,output head,64500,0.2273,1.6386,3.8277,1.6722,3.7533
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1539,1.6463,3.5215,1.6702,3.4834
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1782,1.6463,3.5215,1.6523,3.5088
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,0,attention q/k/v,344064,0.2784,1.6463,3.5215,1.8283,3.3711
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,0,attention output,115584,0.3338,1.6463,3.5215,2.0467,3.2212
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,0,LayerNorms,3072,0.0910,1.6463,3.5215,1.7691,3.3252
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,0,FFN up (net.0),264192,0.2224,1.6463,3.5215,1.8231,3.4704
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,0,FFN down (net.2),262656,0.5572,1.6463,3.5215,2.6222,3.0664
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,0,output head,64500,0.2281,1.6463,3.5215,1.7156,3.4608
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1531,1.6366,3.5911,1.6526,3.5658
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1819,1.6366,3.5911,1.6428,3.5815
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,0,attention q/k/v,344064,0.2757,1.6366,3.5911,1.9994,3.2975
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,0,attention output,115584,0.3317,1.6366,3.5911,1.9671,3.2469
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,0,LayerNorms,3072,0.0771,1.6366,3.5911,1.7498,3.3211
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,0,FFN up (net.0),264192,0.2386,1.6366,3.5911,1.7887,3.3664
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,0,FFN down (net.2),262656,0.5556,1.6366,3.5911,2.5568,3.2053
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,0,output head,64500,0.2247,1.6366,3.5911,1.6664,3.5269
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1563,1.6429,3.9587,1.6603,3.9319
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1851,1.6429,3.9587,1.6497,3.9666
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,0,attention q/k/v,344064,0.2666,1.6429,3.9587,1.9858,3.8121
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,0,attention output,115584,0.3408,1.6429,3.9587,2.0231,3.6880
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,0,LayerNorms,3072,0.0848,1.6429,3.9587,1.7976,3.6898
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,0,FFN up (net.0),264192,0.2634,1.6429,3.9587,1.8386,3.8043
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,0,FFN down (net.2),262656,0.5687,1.6429,3.9587,2.8105,3.2993
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,0,output head,64500,0.2427,1.6429,3.9587,1.6763,3.8823
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1484,1.6469,3.6651,1.6617,3.6298
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1733,1.6469,3.6651,1.6522,3.6448
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,0,attention q/k/v,344064,0.2685,1.6469,3.6651,1.8250,3.2558
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,0,attention output,115584,0.3522,1.6469,3.6651,1.9456,3.4153
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,0,LayerNorms,3072,0.0892,1.6469,3.6651,1.7754,3.3092
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,0,FFN up (net.0),264192,0.2433,1.6469,3.6651,1.8035,3.4496
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,0,FFN down (net.2),262656,0.5524,1.6469,3.6651,2.6203,3.0619
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,0,output head,64500,0.2527,1.6469,3.6651,1.6854,3.5826
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1497,1.6632,4.0956,1.6778,4.0621
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1785,1.6632,4.0956,1.6734,4.0636
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,0,attention q/k/v,147456,0.3693,1.6632,4.0956,2.1865,3.8266
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,0,attention output,49536,0.3556,1.6632,4.0956,2.0874,3.8357
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,0,LayerNorms,2560,0.0872,1.6632,4.0956,1.8263,3.8400
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,0,FFN up (net.0),396288,0.2546,1.6632,4.0956,2.0398,3.8668
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,0,FFN down (net.2),393984,0.6049,1.6632,4.0956,2.4831,3.4991
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,0,output head,64500,0.1906,1.6632,4.0956,1.7013,3.9755
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1520,1.6544,4.6842,1.6791,4.6450
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1759,1.6544,4.6842,1.6582,4.6947
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,0,attention q/k/v,147456,0.3658,1.6544,4.6842,2.0262,4.1083
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,0,attention output,49536,0.3569,1.6544,4.6842,2.0012,4.1782
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,0,LayerNorms,2560,0.0857,1.6544,4.6842,1.7771,4.2960
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,0,FFN up (net.0),396288,0.2686,1.6544,4.6842,2.0469,4.1267
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,0,FFN down (net.2),393984,0.6101,1.6544,4.6842,2.5321,3.5215
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,0,output head,64500,0.1968,1.6544,4.6842,1.6923,4.5724
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1496,1.6531,4.2609,1.6724,4.2451
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1869,1.6531,4.2609,1.6612,4.2699
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,0,attention q/k/v,147456,0.3918,1.6531,4.2609,2.2622,3.8853
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,0,attention output,49536,0.3676,1.6531,4.2609,2.0474,4.0078
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,0,LayerNorms,2560,0.1112,1.6531,4.2609,1.8768,3.8373
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,0,FFN up (net.0),396288,0.2737,1.6531,4.2609,1.9859,4.1381
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,0,FFN down (net.2),393984,0.5988,1.6531,4.2609,2.4300,3.7272
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,0,output head,64500,0.1739,1.6531,4.2609,1.6904,4.0478
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1398,1.6606,4.1928,1.6744,4.1706
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1933,1.6606,4.1928,1.6713,4.1966
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,0,attention q/k/v,147456,0.3932,1.6606,4.1928,2.2934,3.8087
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,0,attention output,49536,0.3696,1.6606,4.1928,2.1204,3.7913
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,0,LayerNorms,2560,0.0816,1.6606,4.1928,1.7932,3.9988
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,0,FFN up (net.0),396288,0.2814,1.6606,4.1928,2.0278,3.8042
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,0,FFN down (net.2),393984,0.6009,1.6606,4.1928,2.3955,3.6992
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,0,output head,64500,0.1638,1.6606,4.1928,1.6899,4.1377
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1418,1.6508,4.2832,1.6657,4.2691
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1843,1.6508,4.2832,1.6594,4.2920
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,0,attention q/k/v,147456,0.4042,1.6508,4.2832,2.2638,3.9700
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,0,attention output,49536,0.3641,1.6508,4.2832,1.9960,3.9573
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,0,LayerNorms,2560,0.0771,1.6508,4.2832,1.7626,4.0566
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,0,FFN up (net.0),396288,0.2724,1.6508,4.2832,2.0435,3.8998
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,0,FFN down (net.2),393984,0.5951,1.6508,4.2832,2.4676,3.6954
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,0,output head,64500,0.1715,1.6508,4.2832,1.6788,4.1006
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1471,1.6532,4.2139,1.6717,4.2042
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1923,1.6532,4.2139,1.6661,4.2012
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,0,attention q/k/v,147456,0.3960,1.6532,4.2139,2.1926,3.9384
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,0,attention output,49536,0.3291,1.6532,4.2139,1.8947,3.9023
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,0,LayerNorms,2560,0.1053,1.6532,4.2139,1.8698,3.7565
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,0,FFN up (net.0),396288,0.2644,1.6532,4.2139,1.9532,3.9351
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,0,FFN down (net.2),393984,0.5960,1.6532,4.2139,2.4877,3.4774
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,0,output head,64500,0.2151,1.6532,4.2139,1.7023,4.0147
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1578,1.6471,3.9308,1.6677,3.8744
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1755,1.6471,3.9308,1.6551,3.9331
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,0,attention q/k/v,147456,0.3949,1.6471,3.9308,2.0484,3.7045
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,0,attention output,49536,0.3524,1.6471,3.9308,2.0211,3.5340
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,0,LayerNorms,2560,0.0908,1.6471,3.9308,1.7541,3.5666
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,0,FFN up (net.0),396288,0.2524,1.6471,3.9308,2.0165,3.7354
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,0,FFN down (net.2),393984,0.5978,1.6471,3.9308,2.4570,3.2333
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,0,output head,64500,0.1835,1.6471,3.9308,1.6838,3.9812
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1528,1.6557,3.9764,1.6811,3.9605
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1944,1.6557,3.9764,1.6702,3.9502
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,0,attention q/k/v,147456,0.4053,1.6557,3.9764,2.2072,3.5585
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,0,attention output,49536,0.3373,1.6557,3.9764,1.9518,3.7122
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,0,LayerNorms,2560,0.0759,1.6557,3.9764,1.7282,3.8812
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,0,FFN up (net.0),396288,0.2614,1.6557,3.9764,1.9828,3.5724
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,0,FFN down (net.2),393984,0.5897,1.6557,3.9764,2.3945,3.4144
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,0,output head,64500,0.1647,1.6557,3.9764,1.6827,3.8487
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1405,1.6490,4.2030,1.6665,4.1990
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1836,1.6490,4.2030,1.6579,4.1900
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,0,attention q/k/v,147456,0.4050,1.6490,4.2030,2.2992,3.8545
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,0,attention output,49536,0.3824,1.6490,4.2030,2.0368,3.9892
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,0,LayerNorms,2560,0.1065,1.6490,4.2030,1.8461,3.9267
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,0,FFN up (net.0),396288,0.2826,1.6490,4.2030,2.0542,3.9285
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,0,FFN down (net.2),393984,0.5995,1.6490,4.2030,2.4903,3.6431
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,0,output head,64500,0.2107,1.6490,4.2030,1.6786,4.1305
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,0,token embedding,64000,0.1592,1.6456,4.1635,1.6668,4.1087
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,0,position embedding,16384,0.1759,1.6456,4.1635,1.6525,4.1466
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,0,attention q/k/v,147456,0.3809,1.6456,4.1635,2.1171,3.8520
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,0,attention output,49536,0.3859,1.6456,4.1635,2.1350,3.7233
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,0,LayerNorms,2560,0.0895,1.6456,4.1635,1.8224,3.7793
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,0,FFN up (net.0),396288,0.2735,1.6456,4.1635,1.9477,4.1359
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,0,FFN down (net.2),393984,0.5948,1.6456,4.1635,2.4536,3.5248
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,0,output head,64500,0.2521,1.6456,4.1635,1.7053,4.0926
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0623,1.6417,3.3128,1.6438,3.3093
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0981,1.6417,3.3128,1.6430,3.3110
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,10,attention q/k/v,245760,0.2981,1.6417,3.3128,1.8870,3.2673
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,10,attention output,82560,0.3371,1.6417,3.3128,2.0386,2.7784
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,10,LayerNorms,2816,0.0694,1.6417,3.3128,1.8284,3.0370
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,10,FFN up (net.0),330240,0.1824,1.6417,3.3128,1.6980,3.3582
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,10,FFN down (net.2),328320,0.5561,1.6417,3.3128,2.3335,2.7212
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,10,output head,64500,0.1189,1.6417,3.3128,1.6536,3.2922
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0607,1.6449,3.4294,1.6472,3.4218
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0898,1.6449,3.4294,1.6468,3.4153
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,10,attention q/k/v,245760,0.3043,1.6449,3.4294,1.8840,3.3565
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,10,attention output,82560,0.3109,1.6449,3.4294,1.9707,2.8821
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,10,LayerNorms,2816,0.0771,1.6449,3.4294,1.8509,3.3190
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,10,FFN up (net.0),330240,0.1873,1.6449,3.4294,1.7039,3.2853
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,10,FFN down (net.2),328320,0.5667,1.6449,3.4294,2.3817,2.6596
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,10,output head,64500,0.1830,1.6449,3.4294,1.6812,3.3252
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0643,1.6437,3.4836,1.6458,3.4871
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1048,1.6437,3.4836,1.6463,3.4770
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,10,attention q/k/v,245760,0.3005,1.6437,3.4836,1.9641,3.4294
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,10,attention output,82560,0.3558,1.6437,3.4836,2.0411,3.1611
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,10,LayerNorms,2816,0.0918,1.6437,3.4836,1.8081,3.1013
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,10,FFN up (net.0),330240,0.1895,1.6437,3.4836,1.6899,3.4904
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,10,FFN down (net.2),328320,0.5550,1.6437,3.4836,2.4267,2.8126
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,10,output head,64500,0.1162,1.6437,3.4836,1.6575,3.4750
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0710,1.6470,3.3684,1.6524,3.3591
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0998,1.6470,3.3684,1.6492,3.3649
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,10,attention q/k/v,245760,0.3103,1.6470,3.3684,1.8983,3.2197
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,10,attention output,82560,0.3178,1.6470,3.3684,1.9554,2.9441
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,10,LayerNorms,2816,0.0878,1.6470,3.3684,1.7832,3.0272
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,10,FFN up (net.0),330240,0.1705,1.6470,3.3684,1.7052,3.3443
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,10,FFN down (net.2),328320,0.5517,1.6470,3.3684,2.3518,2.5691
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,10,output head,64500,0.1052,1.6470,3.3684,1.6588,3.3427
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0654,1.6431,3.2727,1.6467,3.2500
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1040,1.6431,3.2727,1.6471,3.2636
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,10,attention q/k/v,245760,0.3024,1.6431,3.2727,1.8006,3.1775
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,10,attention output,82560,0.3023,1.6431,3.2727,1.8617,2.8644
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,10,LayerNorms,2816,0.0920,1.6431,3.2727,1.8227,2.9503
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,10,FFN up (net.0),330240,0.1589,1.6431,3.2727,1.6734,3.2687
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,10,FFN down (net.2),328320,0.5510,1.6431,3.2727,2.3465,2.4913
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,10,output head,64500,0.1243,1.6431,3.2727,1.6551,3.2630
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0599,1.6388,3.3872,1.6410,3.3856
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1153,1.6388,3.3872,1.6458,3.3835
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,10,attention q/k/v,245760,0.3093,1.6388,3.3872,1.9135,3.2901
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,10,attention output,82560,0.3413,1.6388,3.3872,1.9040,3.0792
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,10,LayerNorms,2816,0.0842,1.6388,3.3872,1.9487,2.9277
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,10,FFN up (net.0),330240,0.1747,1.6388,3.3872,1.6802,3.2619
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,10,FFN down (net.2),328320,0.5482,1.6388,3.3872,2.1987,2.8051
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,10,output head,64500,0.1395,1.6388,3.3872,1.6603,3.3405
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0630,1.6346,3.2313,1.6366,3.2175
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1029,1.6346,3.2313,1.6369,3.2301
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,10,attention q/k/v,245760,0.3125,1.6346,3.2313,2.0256,3.1484
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,10,attention output,82560,0.3389,1.6346,3.2313,1.9261,2.8227
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,10,LayerNorms,2816,0.0817,1.6346,3.2313,1.8388,2.9316
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,10,FFN up (net.0),330240,0.1889,1.6346,3.2313,1.6905,3.1809
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,10,FFN down (net.2),328320,0.5476,1.6346,3.2313,2.2724,2.8123
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,10,output head,64500,0.1470,1.6346,3.2313,1.6523,3.2190
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0600,1.6380,3.5392,1.6403,3.5260
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1154,1.6380,3.5392,1.6423,3.5440
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,10,attention q/k/v,245760,0.2902,1.6380,3.5392,2.0420,3.4454
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,10,attention output,82560,0.3470,1.6380,3.5392,2.0011,3.0715
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,10,LayerNorms,2816,0.0638,1.6380,3.5392,1.8383,3.2560
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,10,FFN up (net.0),330240,0.2042,1.6380,3.5392,1.7003,3.4316
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,10,FFN down (net.2),328320,0.5627,1.6380,3.5392,2.3447,2.9713
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,10,output head,64500,0.1900,1.6380,3.5392,1.6791,3.4470
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0559,1.6461,3.7656,1.6489,3.7392
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1062,1.6461,3.7656,1.6485,3.7582
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,10,attention q/k/v,245760,0.2923,1.6461,3.7656,1.8584,3.3975
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,10,attention output,82560,0.3292,1.6461,3.7656,1.9088,3.2333
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,10,LayerNorms,2816,0.0999,1.6461,3.7656,1.8204,3.1621
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,10,FFN up (net.0),330240,0.1998,1.6461,3.7656,1.7048,3.7155
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,10,FFN down (net.2),328320,0.5578,1.6461,3.7656,2.3656,2.6155
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,10,output head,64500,0.1593,1.6461,3.7656,1.6666,3.6666
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0637,1.6451,3.5779,1.6471,3.5775
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0949,1.6451,3.5779,1.6470,3.5777
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,10,attention q/k/v,245760,0.3074,1.6451,3.5779,2.0960,3.3467
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,10,attention output,82560,0.3010,1.6451,3.5779,1.9116,3.3122
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,10,LayerNorms,2816,0.0790,1.6451,3.5779,1.8944,3.2509
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,10,FFN up (net.0),330240,0.1903,1.6451,3.5779,1.6948,3.4659
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,10,FFN down (net.2),328320,0.5603,1.6451,3.5779,2.3614,2.8695
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,10,output head,64500,0.1350,1.6451,3.5779,1.6606,3.5451
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0658,1.6483,3.1354,1.6499,3.1328
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0993,1.6483,3.1354,1.6502,3.1337
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,10,attention q/k/v,344064,0.2291,1.6483,3.1354,1.7805,3.0522
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,10,attention output,115584,0.3305,1.6483,3.1354,1.9441,2.7912
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,10,LayerNorms,3072,0.0960,1.6483,3.1354,1.7956,2.9462
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,10,FFN up (net.0),264192,0.1571,1.6483,3.1354,1.6783,3.0932
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,10,FFN down (net.2),262656,0.5408,1.6483,3.1354,2.5091,2.5328
+exp\d128_lr0.003_ASASASA_s1337\model.pt,ASASASA,1337,weightspacelabs/theta-200M,real,10,output head,64500,0.1106,1.6483,3.1354,1.6810,3.1207
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0615,1.6469,3.5277,1.6496,3.5226
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0960,1.6469,3.5277,1.6487,3.5208
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,10,attention q/k/v,344064,0.2304,1.6469,3.5277,2.0190,3.3378
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,10,attention output,115584,0.3238,1.6469,3.5277,1.9732,3.0618
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,10,LayerNorms,3072,0.0709,1.6469,3.5277,1.8284,3.2323
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,10,FFN up (net.0),264192,0.1752,1.6469,3.5277,1.7023,3.4590
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,10,FFN down (net.2),262656,0.5445,1.6469,3.5277,2.5940,2.9078
+exp\d128_lr0.003_ASASASA_s1\model.pt,ASASASA,1,weightspacelabs/theta-200M,real,10,output head,64500,0.1522,1.6469,3.5277,1.6575,3.5068
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0624,1.6363,3.2259,1.6391,3.2201
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0988,1.6363,3.2259,1.6384,3.2273
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,10,attention q/k/v,344064,0.2573,1.6363,3.2259,1.9043,3.1311
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,10,attention output,115584,0.3356,1.6363,3.2259,1.9367,2.8384
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,10,LayerNorms,3072,0.0826,1.6363,3.2259,1.7541,3.0626
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,10,FFN up (net.0),264192,0.1958,1.6363,3.2259,1.6872,3.1884
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,10,FFN down (net.2),262656,0.5234,1.6363,3.2259,2.4189,2.7669
+exp\d128_lr0.003_ASASASA_s2\model.pt,ASASASA,2,weightspacelabs/theta-200M,real,10,output head,64500,0.1473,1.6363,3.2259,1.6669,3.2061
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0655,1.6384,3.3644,1.6411,3.3568
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0968,1.6384,3.3644,1.6401,3.3568
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,10,attention q/k/v,344064,0.2411,1.6384,3.3644,1.8287,3.2575
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,10,attention output,115584,0.3348,1.6384,3.3644,1.9377,2.9836
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,10,LayerNorms,3072,0.0912,1.6384,3.3644,1.9074,2.9325
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,10,FFN up (net.0),264192,0.1787,1.6384,3.3644,1.6832,3.3508
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,10,FFN down (net.2),262656,0.5251,1.6384,3.3644,2.6299,2.8675
+exp\d128_lr0.003_ASASASA_s3\model.pt,ASASASA,3,weightspacelabs/theta-200M,real,10,output head,64500,0.1370,1.6384,3.3644,1.6474,3.3796
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0639,1.6407,3.1486,1.6428,3.1480
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0978,1.6407,3.1486,1.6428,3.1440
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,10,attention q/k/v,344064,0.2657,1.6407,3.1486,1.7889,3.0708
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,10,attention output,115584,0.3060,1.6407,3.1486,1.8062,2.8728
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,10,LayerNorms,3072,0.0698,1.6407,3.1486,1.7302,3.1075
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,10,FFN up (net.0),264192,0.1937,1.6407,3.1486,1.6837,3.1741
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,10,FFN down (net.2),262656,0.5253,1.6407,3.1486,2.5739,2.2226
+exp\d128_lr0.003_ASASASA_s4\model.pt,ASASASA,4,weightspacelabs/theta-200M,real,10,output head,64500,0.1383,1.6407,3.1486,1.6605,3.1481
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0608,1.6386,3.3907,1.6411,3.3875
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1099,1.6386,3.3907,1.6440,3.3800
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,10,attention q/k/v,344064,0.2566,1.6386,3.3907,2.0251,3.1219
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,10,attention output,115584,0.3360,1.6386,3.3907,1.9676,2.9888
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,10,LayerNorms,3072,0.1006,1.6386,3.3907,1.8465,2.9826
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,10,FFN up (net.0),264192,0.2024,1.6386,3.3907,1.6973,3.2554
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,10,FFN down (net.2),262656,0.5215,1.6386,3.3907,2.2907,3.0652
+exp\d128_lr0.003_ASASASA_s5\model.pt,ASASASA,5,weightspacelabs/theta-200M,real,10,output head,64500,0.1552,1.6386,3.3907,1.6565,3.3499
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0618,1.6463,3.1391,1.6482,3.1345
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0996,1.6463,3.1391,1.6481,3.1375
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,10,attention q/k/v,344064,0.2696,1.6463,3.1391,1.7525,3.0407
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,10,attention output,115584,0.3242,1.6463,3.1391,1.9598,2.7858
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,10,LayerNorms,3072,0.0732,1.6463,3.1391,1.7513,2.8975
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,10,FFN up (net.0),264192,0.1762,1.6463,3.1391,1.6984,3.1302
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,10,FFN down (net.2),262656,0.5220,1.6463,3.1391,2.4285,2.4982
+exp\d128_lr0.003_ASASASA_s6\model.pt,ASASASA,6,weightspacelabs/theta-200M,real,10,output head,64500,0.1657,1.6463,3.1391,1.6886,3.1087
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0573,1.6366,3.3250,1.6385,3.3148
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1073,1.6366,3.3250,1.6385,3.3284
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,10,attention q/k/v,344064,0.2567,1.6366,3.3250,1.8889,3.2337
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,10,attention output,115584,0.3038,1.6366,3.3250,1.8907,3.0640
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,10,LayerNorms,3072,0.0705,1.6366,3.3250,1.8465,2.8905
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,10,FFN up (net.0),264192,0.1788,1.6366,3.3250,1.6897,3.2530
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,10,FFN down (net.2),262656,0.5224,1.6366,3.3250,2.4562,2.8229
+exp\d128_lr0.003_ASASASA_s7\model.pt,ASASASA,7,weightspacelabs/theta-200M,real,10,output head,64500,0.1373,1.6366,3.3250,1.6491,3.3090
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0578,1.6429,3.5919,1.6449,3.5825
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1048,1.6429,3.5919,1.6445,3.5972
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,10,attention q/k/v,344064,0.2435,1.6429,3.5919,1.8887,3.4267
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,10,attention output,115584,0.3229,1.6429,3.5919,1.9721,3.2301
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,10,LayerNorms,3072,0.0732,1.6429,3.5919,1.8532,3.2784
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,10,FFN up (net.0),264192,0.1952,1.6429,3.5919,1.6987,3.4710
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,10,FFN down (net.2),262656,0.5341,1.6429,3.5919,2.5179,2.8758
+exp\d128_lr0.003_ASASASA_s8\model.pt,ASASASA,8,weightspacelabs/theta-200M,real,10,output head,64500,0.1649,1.6429,3.5919,1.6638,3.5769
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0615,1.6469,3.1178,1.6488,3.1060
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0941,1.6469,3.1178,1.6484,3.1258
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,10,attention q/k/v,344064,0.2448,1.6469,3.1178,1.7656,3.0367
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,10,attention output,115584,0.3327,1.6469,3.1178,1.9008,2.7904
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,10,LayerNorms,3072,0.0816,1.6469,3.1178,1.8072,2.8181
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,10,FFN up (net.0),264192,0.1749,1.6469,3.1178,1.7031,3.0631
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,10,FFN down (net.2),262656,0.5162,1.6469,3.1178,2.4766,2.5962
+exp\d128_lr0.003_ASASASA_s9\model.pt,ASASASA,9,weightspacelabs/theta-200M,real,10,output head,64500,0.1416,1.6469,3.1178,1.6560,3.1056
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0631,1.6632,3.2702,1.6651,3.2651
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0967,1.6632,3.2702,1.6652,3.2712
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,10,attention q/k/v,147456,0.3499,1.6632,3.2702,2.0417,3.1496
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,10,attention output,49536,0.3290,1.6632,3.2702,2.0091,2.8617
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,10,LayerNorms,2560,0.0857,1.6632,3.2702,1.9033,2.9870
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,10,FFN up (net.0),396288,0.1835,1.6632,3.2702,1.7037,3.3797
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,10,FFN down (net.2),393984,0.5847,1.6632,3.2702,2.3270,2.8260
+exp\d128_lr0.003_AMAMAM_s1337\model.pt,AMAMAM,1337,weightspacelabs/theta-200M,real,10,output head,64500,0.1534,1.6632,3.2702,1.6844,3.2883
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0638,1.6544,3.3687,1.6577,3.3575
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0871,1.6544,3.3687,1.6565,3.3733
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,10,attention q/k/v,147456,0.3354,1.6544,3.3687,1.9105,3.1307
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,10,attention output,49536,0.3300,1.6544,3.3687,1.9718,2.9241
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,10,LayerNorms,2560,0.0725,1.6544,3.3687,1.7721,3.1751
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,10,FFN up (net.0),396288,0.1878,1.6544,3.3687,1.7087,3.3000
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,10,FFN down (net.2),393984,0.5897,1.6544,3.3687,2.4176,2.6677
+exp\d128_lr0.003_AMAMAM_s1\model.pt,AMAMAM,1,weightspacelabs/theta-200M,real,10,output head,64500,0.1245,1.6544,3.3687,1.6731,3.3556
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0571,1.6531,3.6748,1.6562,3.6610
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1013,1.6531,3.6748,1.6555,3.6746
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,10,attention q/k/v,147456,0.3663,1.6531,3.6748,2.1741,3.2954
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,10,attention output,49536,0.3491,1.6531,3.6748,2.0424,3.2872
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,10,LayerNorms,2560,0.0985,1.6531,3.6748,1.8672,3.2839
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,10,FFN up (net.0),396288,0.2019,1.6531,3.6748,1.7089,3.6293
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,10,FFN down (net.2),393984,0.5781,1.6531,3.6748,2.3035,3.1486
+exp\d128_lr0.003_AMAMAM_s2\model.pt,AMAMAM,2,weightspacelabs/theta-200M,real,10,output head,64500,0.1057,1.6531,3.6748,1.6679,3.6423
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0607,1.6606,3.4098,1.6631,3.4086
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0990,1.6606,3.4098,1.6625,3.4047
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,10,attention q/k/v,147456,0.3610,1.6606,3.4098,1.9963,3.1175
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,10,attention output,49536,0.3449,1.6606,3.4098,2.0763,2.8402
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,10,LayerNorms,2560,0.0646,1.6606,3.4098,1.7504,3.1586
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,10,FFN up (net.0),396288,0.2017,1.6606,3.4098,1.7078,3.4276
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,10,FFN down (net.2),393984,0.5791,1.6606,3.4098,2.2865,2.9351
+exp\d128_lr0.003_AMAMAM_s3\model.pt,AMAMAM,3,weightspacelabs/theta-200M,real,10,output head,64500,0.1224,1.6606,3.4098,1.6788,3.3620
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0572,1.6508,3.3469,1.6531,3.3474
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1031,1.6508,3.3469,1.6542,3.3458
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,10,attention q/k/v,147456,0.3755,1.6508,3.3469,2.0516,3.0527
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,10,attention output,49536,0.3268,1.6508,3.3469,1.9128,2.9866
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,10,LayerNorms,2560,0.0736,1.6508,3.3469,1.8440,3.0308
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,10,FFN up (net.0),396288,0.1981,1.6508,3.3469,1.6981,3.3416
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,10,FFN down (net.2),393984,0.5722,1.6508,3.3469,2.3401,2.8961
+exp\d128_lr0.003_AMAMAM_s4\model.pt,AMAMAM,4,weightspacelabs/theta-200M,real,10,output head,64500,0.1037,1.6508,3.3469,1.6652,3.3313
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0586,1.6532,3.5584,1.6550,3.5584
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1114,1.6532,3.5584,1.6586,3.5492
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,10,attention q/k/v,147456,0.3724,1.6532,3.5584,2.0829,3.3331
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,10,attention output,49536,0.3012,1.6532,3.5584,1.8684,3.2398
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,10,LayerNorms,2560,0.0918,1.6532,3.5584,1.8799,3.1342
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,10,FFN up (net.0),396288,0.1899,1.6532,3.5584,1.7095,3.4745
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,10,FFN down (net.2),393984,0.5750,1.6532,3.5584,2.3653,2.7481
+exp\d128_lr0.003_AMAMAM_s5\model.pt,AMAMAM,5,weightspacelabs/theta-200M,real,10,output head,64500,0.1428,1.6532,3.5584,1.6766,3.4930
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0665,1.6471,3.3610,1.6500,3.3392
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0951,1.6471,3.3610,1.6492,3.3720
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,10,attention q/k/v,147456,0.3774,1.6471,3.3610,1.9374,3.1330
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,10,attention output,49536,0.3179,1.6471,3.3610,1.9055,2.9062
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,10,LayerNorms,2560,0.0772,1.6471,3.3610,1.7654,3.1201
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,10,FFN up (net.0),396288,0.1864,1.6471,3.3610,1.7155,3.2301
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,10,FFN down (net.2),393984,0.5782,1.6471,3.3610,2.3517,2.5303
+exp\d128_lr0.003_AMAMAM_s6\model.pt,AMAMAM,6,weightspacelabs/theta-200M,real,10,output head,64500,0.1437,1.6471,3.3610,1.6701,3.3156
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0592,1.6557,3.3690,1.6576,3.3676
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,10,position embedding,16384,0.1118,1.6557,3.3690,1.6592,3.3672
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,10,attention q/k/v,147456,0.3840,1.6557,3.3690,2.0835,2.9861
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,10,attention output,49536,0.3138,1.6557,3.3690,1.9227,2.9351
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,10,LayerNorms,2560,0.0583,1.6557,3.3690,1.6959,3.1558
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,10,FFN up (net.0),396288,0.1932,1.6557,3.3690,1.7003,3.3337
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,10,FFN down (net.2),393984,0.5702,1.6557,3.3690,2.3182,2.7536
+exp\d128_lr0.003_AMAMAM_s7\model.pt,AMAMAM,7,weightspacelabs/theta-200M,real,10,output head,64500,0.1242,1.6557,3.3690,1.6716,3.3265
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0529,1.6490,3.6541,1.6504,3.6591
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0991,1.6490,3.6541,1.6512,3.6487
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,10,attention q/k/v,147456,0.3831,1.6490,3.6541,2.0303,3.3544
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,10,attention output,49536,0.3551,1.6490,3.6541,1.9682,3.2114
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,10,LayerNorms,2560,0.1042,1.6490,3.6541,1.8773,3.2709
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,10,FFN up (net.0),396288,0.2124,1.6490,3.6541,1.7234,3.5946
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,10,FFN down (net.2),393984,0.5826,1.6490,3.6541,2.4200,2.9513
+exp\d128_lr0.003_AMAMAM_s8\model.pt,AMAMAM,8,weightspacelabs/theta-200M,real,10,output head,64500,0.1329,1.6490,3.6541,1.6614,3.6467
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,10,token embedding,64000,0.0630,1.6456,3.6089,1.6479,3.6084
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,10,position embedding,16384,0.0907,1.6456,3.6089,1.6478,3.6123
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,10,attention q/k/v,147456,0.3633,1.6456,3.6089,2.0075,3.4325
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,10,attention output,49536,0.3682,1.6456,3.6089,2.0897,3.0716
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,10,LayerNorms,2560,0.0832,1.6456,3.6089,1.8639,3.1819
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,10,FFN up (net.0),396288,0.2100,1.6456,3.6089,1.7056,3.6550
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,10,FFN down (net.2),393984,0.5777,1.6456,3.6089,2.3217,2.9712
+exp\d128_lr0.003_AMAMAM_s9\model.pt,AMAMAM,9,weightspacelabs/theta-200M,real,10,output head,64500,0.1462,1.6456,3.6089,1.6683,3.6467
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,100,token embedding,64000,0.0224,1.6417,2.8021,1.6417,2.8025
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,100,position embedding,16384,0.0712,1.6417,2.8021,1.6426,2.8000
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,100,attention q/k/v,245760,0.2847,1.6417,2.8021,1.7641,2.8301
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,100,attention output,82560,0.3197,1.6417,2.8021,1.9066,2.3916
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,100,LayerNorms,2816,0.0610,1.6417,2.8021,1.7873,2.5261
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,100,FFN up (net.0),330240,0.1290,1.6417,2.8021,1.6663,2.8180
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,100,FFN down (net.2),328320,0.5056,1.6417,2.8021,2.1069,2.3159
+exp\d128_lr0.003_AAAAA_s1337\model.pt,AAAAA,1337,weightspacelabs/theta-200M,real,100,output head,64500,0.0807,1.6417,2.8021,1.6467,2.7990
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,100,token embedding,64000,0.0214,1.6449,2.7388,1.6451,2.7385
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,100,position embedding,16384,0.0564,1.6449,2.7388,1.6457,2.7368
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,100,attention q/k/v,245760,0.2795,1.6449,2.7388,1.7577,2.7367
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,100,attention output,82560,0.2829,1.6449,2.7388,1.8791,2.3674
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,100,LayerNorms,2816,0.0674,1.6449,2.7388,1.7620,2.5059
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,100,FFN up (net.0),330240,0.1223,1.6449,2.7388,1.6680,2.7026
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,100,FFN down (net.2),328320,0.5107,1.6449,2.7388,2.1047,2.2347
+exp\d128_lr0.003_AAAAA_s1\model.pt,AAAAA,1,weightspacelabs/theta-200M,real,100,output head,64500,0.0828,1.6449,2.7388,1.6521,2.7377
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,100,token embedding,64000,0.0184,1.6437,2.9065,1.6438,2.9069
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,100,position embedding,16384,0.0589,1.6437,2.9065,1.6444,2.9065
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,100,attention q/k/v,245760,0.2881,1.6437,2.9065,1.8300,2.8265
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,100,attention output,82560,0.3291,1.6437,2.9065,1.8921,2.5202
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,100,LayerNorms,2816,0.0679,1.6437,2.9065,1.7213,2.6561
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,100,FFN up (net.0),330240,0.1352,1.6437,2.9065,1.6680,2.9641
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,100,FFN down (net.2),328320,0.5033,1.6437,2.9065,2.1480,2.4004
+exp\d128_lr0.003_AAAAA_s2\model.pt,AAAAA,2,weightspacelabs/theta-200M,real,100,output head,64500,0.0725,1.6437,2.9065,1.6503,2.8979
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,100,token embedding,64000,0.0248,1.6470,3.0964,1.6472,3.0964
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,100,position embedding,16384,0.0620,1.6470,3.0964,1.6478,3.0975
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,100,attention q/k/v,245760,0.2929,1.6470,3.0964,1.8198,3.0366
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,100,attention output,82560,0.3016,1.6470,3.0964,1.8687,2.7313
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,100,LayerNorms,2816,0.0803,1.6470,3.0964,1.8183,2.6880
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,100,FFN up (net.0),330240,0.1260,1.6470,3.0964,1.6799,3.0946
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,100,FFN down (net.2),328320,0.5049,1.6470,3.0964,2.1665,2.2890
+exp\d128_lr0.003_AAAAA_s3\model.pt,AAAAA,3,weightspacelabs/theta-200M,real,100,output head,64500,0.0722,1.6470,3.0964,1.6515,3.0869
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,100,token embedding,64000,0.0276,1.6431,2.8148,1.6431,2.8147
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,100,position embedding,16384,0.0709,1.6431,2.8148,1.6440,2.8182
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,100,attention q/k/v,245760,0.2915,1.6431,2.8148,1.7491,2.7000
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,100,attention output,82560,0.2908,1.6431,2.8148,1.8077,2.4675
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,100,LayerNorms,2816,0.0813,1.6431,2.8148,1.7746,2.5319
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,100,FFN up (net.0),330240,0.1129,1.6431,2.8148,1.6579,2.8079
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,100,FFN down (net.2),328320,0.4976,1.6431,2.8148,2.1160,2.2167
+exp\d128_lr0.003_AAAAA_s4\model.pt,AAAAA,4,weightspacelabs/theta-200M,real,100,output head,64500,0.0838,1.6431,2.8148,1.6521,2.8085
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,100,token embedding,64000,0.0214,1.6388,2.7380,1.6390,2.7371
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,100,position embedding,16384,0.0538,1.6388,2.7380,1.6399,2.7352
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,100,attention q/k/v,245760,0.2898,1.6388,2.7380,1.7804,2.6494
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,100,attention output,82560,0.3344,1.6388,2.7380,1.8605,2.3900
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,100,LayerNorms,2816,0.0684,1.6388,2.7380,1.7675,2.4288
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,100,FFN up (net.0),330240,0.1165,1.6388,2.7380,1.6554,2.7076
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,100,FFN down (net.2),328320,0.4964,1.6388,2.7380,1.9923,2.3023
+exp\d128_lr0.003_AAAAA_s5\model.pt,AAAAA,5,weightspacelabs/theta-200M,real,100,output head,64500,0.0643,1.6388,2.7380,1.6422,2.7349
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,100,token embedding,64000,0.0212,1.6346,2.7676,1.6349,2.7663
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,100,position embedding,16384,0.0559,1.6346,2.7676,1.6353,2.7643
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,100,attention q/k/v,245760,0.2923,1.6346,2.7676,1.7797,2.7049
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,100,attention output,82560,0.3201,1.6346,2.7676,1.8341,2.3816
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,100,LayerNorms,2816,0.0600,1.6346,2.7676,1.7463,2.4979
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,100,FFN up (net.0),330240,0.1242,1.6346,2.7676,1.6549,2.7363
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,100,FFN down (net.2),328320,0.4929,1.6346,2.7676,2.0671,2.2716
+exp\d128_lr0.003_AAAAA_s6\model.pt,AAAAA,6,weightspacelabs/theta-200M,real,100,output head,64500,0.0723,1.6346,2.7676,1.6399,2.7590
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,100,token embedding,64000,0.0203,1.6380,2.7879,1.6382,2.7878
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,100,position embedding,16384,0.0578,1.6380,2.7879,1.6391,2.7832
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,100,attention q/k/v,245760,0.2716,1.6380,2.7879,1.8082,2.7021
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,100,attention output,82560,0.3219,1.6380,2.7879,1.8818,2.4037
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,100,LayerNorms,2816,0.0453,1.6380,2.7879,1.7699,2.5975
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,100,FFN up (net.0),330240,0.1382,1.6380,2.7879,1.6612,2.7770
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,100,FFN down (net.2),328320,0.5083,1.6380,2.7879,2.0716,2.4111
+exp\d128_lr0.003_AAAAA_s7\model.pt,AAAAA,7,weightspacelabs/theta-200M,real,100,output head,64500,0.0827,1.6380,2.7879,1.6462,2.7802
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,100,token embedding,64000,0.0227,1.6461,2.7492,1.6462,2.7493
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,100,position embedding,16384,0.0828,1.6461,2.7492,1.6473,2.7485
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,100,attention q/k/v,245760,0.2735,1.6461,2.7492,1.7728,2.6261
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,100,attention output,82560,0.3076,1.6461,2.7492,1.8438,2.4454
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,100,LayerNorms,2816,0.0803,1.6461,2.7492,1.7065,2.5265
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,100,FFN up (net.0),330240,0.1338,1.6461,2.7492,1.6684,2.7692
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,100,FFN down (net.2),328320,0.5101,1.6461,2.7492,2.1349,2.1677
+exp\d128_lr0.003_AAAAA_s8\model.pt,AAAAA,8,weightspacelabs/theta-200M,real,100,output head,64500,0.0792,1.6461,2.7492,1.6523,2.7448
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,100,token embedding,64000,0.0255,1.6451,2.9386,1.6454,2.9388
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,100,position embedding,16384,0.0449,1.6451,2.9386,1.6458,2.9385
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,100,attention q/k/v,245760,0.2857,1.6451,2.9386,1.8691,2.8704
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,100,attention output,82560,0.2877,1.6451,2.9386,1.8500,2.5961
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,100,LayerNorms,2816,0.0659,1.6451,2.9386,1.8238,2.6227
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,100,FFN up (net.0),330240,0.1325,1.6451,2.9386,1.6682,2.9228
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,100,FFN down (net.2),328320,0.5076,1.6451,2.9386,2.0982,2.4383
+exp\d128_lr0.003_AAAAA_s9\model.pt,AAAAA,9,weightspacelabs/theta-200M,real,100,output head,64500,0.0668,1.6451,2.9386,1.6484,2.9348

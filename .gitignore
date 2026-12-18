@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv*/
+
+# trained models and big data stay local
+*.pt
+!studies/*/lape/*.pt
+*.npy
+TinyStoriesV2-GPT4-*.txt
+
+# downloads made by zoo_prep.py
+zoo/
+data/
+
+# queue files written by tools/queue_runner.py
+tools/queue/
